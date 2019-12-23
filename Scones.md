@@ -1,5 +1,6 @@
+***
 Makes 8 scones (you should probably double it)
-
+***
 ### Ingredients
 * 2 cups (250g) all-purpose flour
 * 1/2 cup (100g) granulated sugar
@@ -10,7 +11,7 @@ Makes 8 scones (you should probably double it)
 * 1 large egg
 * 1 1/2 teaspoons pure vanilla extract
 * 1-1.5 cups frozen berries or other add-ins
-
+***
 ### Instructions
 1. Preheat oven to 400°F (204°C).
 
@@ -29,5 +30,7 @@ Makes 8 scones (you should probably double it)
 8. Before placing scones in the oven, brush with heavy cream and sprinkle with coarse sugar if desired.
 
 9. Bake for 18-26 minutes or until golden brown around the edges and lightly browned on top. Larger scones take closer to 25 minutes.
+
+***
 
 Source: [Sally's Baking Addiction](https://sallysbakingaddiction.com/scones-recipe/)
