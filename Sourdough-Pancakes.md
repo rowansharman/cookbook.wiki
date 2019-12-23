@@ -1,5 +1,6 @@
+***
 Serves a little more than one hungry boi per cup of flour
-
+***
 ### Ingredients
 * Sourdough starter
 * 2 cups flour
@@ -9,7 +10,7 @@ Serves a little more than one hungry boi per cup of flour
 * 1 tablespoon sugar
 * 1/4 cup cooking oil
 * some baking soda
-
+***
 ### Instructions
 
 1. **The night before**, mix the flour and water together in a big bowl. The water should be room temperature or a little bit warmer. Once you have all the lumps out, add your starter. Don't clean out the starter container, just put it back in the fridge. If there is yellow liquid on top of your starter, pour it out first. Once mixed, cover the bowl with something breathable or place in a paper grocery bag. Leave somewhere warm overnight, around 70 degrees.
@@ -27,5 +28,5 @@ Serves a little more than one hungry boi per cup of flour
 7. Repeat steps 5 and 6 until you run out of batter.
 
 8. Force Onur to eat the extra pancakes.
-
+***
 Source: Gustavus Inn Cookbook
