@@ -8,7 +8,7 @@ Makes 4 servings
 * 14 ounces warm water
 * 1 teaspoon chili powder
 * 2 teaspoons Calde de Tomate tomato bouillon (chicken bouillon also works)
-* 2 teaspoons minced garlic about 2 cloves
+* 2 teaspoons minced garlic (about 2 cloves)
 ***
 ### Instructions
 1. Heat oil in a 5 quart saute pan over medium-high heat. Add rice. Cook rice, stirring constantly, for several minutes, until rice begins to turn a golden color.
