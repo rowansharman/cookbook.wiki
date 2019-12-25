@@ -5,6 +5,8 @@ Makes 1-2 cake pans of caramel
 * Sugar - 4 cups
 * Unsalted butter - 344 g (a little less than a pound)
 * Heavy cream - 2 cups
+
+**Tools**
 * Large pot
 * Oven mitts with which to hold pot
 * Heat-resistant spatula
