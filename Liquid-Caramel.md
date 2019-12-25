@@ -22,7 +22,7 @@ Makes 1-2 cake pans of caramel
 
 2. CAREFULLY add butter to sugar. Stir constantly to prevent burning until there are no visible sugar crystals, and quickly move to the next step (there may be clumps, but that's okay).
 
-3. Stir in the heavy cream, until fully incorporated. The caramel should be a nice light golden color.
+3. **Turn the heat off.** Stir in the heavy cream, until fully incorporated. The caramel should be a nice light golden color.
 
 4. Place the sieve over the cake pans and pour the caramel through it. It will catch the clumps.
 
