@@ -41,7 +41,7 @@ Note: This sauce usually gets more delicious over time.
 
 **Things to put sauce on**
 
-1. Stir fry it I guess? Make rice like you normally would?
+1. Stir fry it I guess? Make rice like you normally would? Make the broccoli kind of al dente, way better that way.
 
 **Plating**
 
