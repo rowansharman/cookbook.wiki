@@ -41,11 +41,11 @@ Note: This sauce usually gets more delicious over time.
 
 **Things to put sauce on**
 
-1. Stir fry it I guess? Make rice like you normally would? Make the broccoli kind of al dente, way better that way.
+Stir fry it I guess? Make rice like you normally would? Make the broccoli kind of al dente, way better that way.
 
 **Plating**
 
-1. Pour the delicious sauce all over everything you made, mmm yummy. If you want to get really fancy, you can pack some rice into a small bowl and turn it upside down on a plate, for a cool rice mound. I like that because it reminds me of the original restaurant I had Vietnamese yellow curry, with my grandma.
+Pour the delicious sauce all over everything you made, mmm yummy. If you want to get really fancy, you can pack some rice into a small bowl and turn it upside down on a plate, for a cool rice mound. I like that because it reminds me of the original restaurant I had Vietnamese yellow curry, with my grandma.
 
 ***
 Source: [Online recipe](https://www.chowhound.com/recipes/vietnamese-yellow-chicken-curry-31519) It's written as a stew, but I like treating the sauce and veggie stuff as different components.
