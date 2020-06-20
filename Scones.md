@@ -10,7 +10,7 @@ Makes 8 scones (you should probably double it)
 * 1/2 cup (120ml) heavy cream or buttermilk (as cold as possible)
 * 1 large egg
 * 1 1/2 teaspoons pure vanilla extract
-* 1-1.5 cups frozen berries or other add-ins
+* 1-1 1/2 cups frozen berries or other add-ins
 ***
 ### Instructions
 1. Preheat oven to 400°F (204°C).
