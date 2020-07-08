@@ -3,11 +3,12 @@
 Black beans are very tolerant (it's hard to mess 'em up). So feel free to add whatever spices or make whatever changes you like. It's unlikely to turn out bad - just different!
 
 Beans also tend to get better (more flavorful and stuff) over time, so I often make them 3 days before I'm planning on eating them. They keep super well in the freezer, so I like keeping individual servings in plastic bags in the freezer and then I can take one out for lunch. Overall, a super easy, cheap, delicious, and nutritious meal! 
-
-Serves 5 hungry bois? Idk a pot lasts me like 10 side servings.
+***
+Serves 5 hungry bois? Idk a pot lasts me like 10 side servings. I recommend a double so you have lots of easy, reheatable leftovers. 
+***
 
 ### Ingredients:
-* 1 pack of dry Goya black beans
+* 14-ounce bag of dry Goya black beans (not canned) 
 * 1 green pepper
 * White/yellow Onion
 * A couple cloves of fresh garlic
