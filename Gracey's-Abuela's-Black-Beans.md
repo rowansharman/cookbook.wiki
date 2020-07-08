@@ -9,12 +9,12 @@ Serves 5 hungry bois? Idk a pot lasts me like 10 side servings. I recommend a do
 
 ### Ingredients:
 * 14-ounce bag of dry Goya black beans (not canned) 
-* 1 green pepper
-* White/yellow Onion
-* A couple cloves of fresh garlic
+* 1 green pepper, chopped up
+* White/yellow Onion, chopped up
+* A couple cloves of fresh garlic, diced
 * A couple bay leaves
 * Salt - watch it (add other spices for flavor before more salt)
-* Pepper
+* Ground pepper
 * Oregano - fresh or spice cabinet (only a little)
 * Turmeric
 * Splash of olive oil
