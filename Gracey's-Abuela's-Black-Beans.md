@@ -28,6 +28,8 @@ Serves 5 hungry bois? Idk a pot lasts me like 10 side servings. I recommend a do
 * Splash of vinegar (got this from a recipe online and it was kinda fun)
 * Literally whatever else you get inspired to add
 
+***
+
 ### Steps: 
 1. Put the beans in a pressure cooker. Completely cover with water (maybe a couple centimeters above the bean line).
 2. Let sit overnight (12 hours or so).
@@ -39,6 +41,8 @@ Serves 5 hungry bois? Idk a pot lasts me like 10 side servings. I recommend a do
 
 Note: If you don't have a pressure cooker, you can use a regular pot with a lid. Just bring the pot to a boil/really hot, then lower to a simmer and stir periodically for like 1.5-2 hours. 
 
+*** 
+
 ## Black Bean Dip 
 
 I haven't tried this yet but my abuela says it's a hit at parties!
@@ -48,3 +52,7 @@ If you're making beans specifically to make dip, add less water to the pot while
 1. Throw the beans in blender. Make it mostly beans, not the liquidy sauce part.
 2. Garnish with cilantro or cheese for a different vibe
 3. Serve with tortilla chips and make friends!
+
+***
+
+Source: Gracey's abuela
