@@ -30,7 +30,7 @@ Serves 5 hungry bois? Idk a pot lasts me like 12 side servings. I recommend a do
 
 ***
 
-### Steps: 
+### Instructions: 
 1. Put the beans in a pressure cooker. Completely cover with water (maybe a couple centimeters above the bean line).
 2. Let sit overnight (12 hours or so).
 3. Chop up the pepper, onion and garlic. Add all to the pot along with the spices. I generally do about twice the amount I naturally want to do and it comes out great. Stir it up!
