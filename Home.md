@@ -1,1 +1,1 @@
-Welcome to the Marauders' Cookbook!
+Welcome to the Marauders Cookbook!
